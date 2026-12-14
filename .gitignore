@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+
+# data, weights and detections stay out of git
+data/
+raw/
+local/
+weights/
+dets/
+results/
+*.pt
+*.pth
+*.npz
+*.mp4
+*.MOV
+*.jpg
+!docs/figures/*.jpg

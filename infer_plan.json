@@ -1,0 +1,85 @@
+{
+  "ghi_chu": "Ke hoach suy luan. Moi job = mot lan chay modal_infer.py tren TOAN BO khung cua cac bo. `weights` la ten tep trong /weights cua Volume (tao boi fetch_finetune_result.py --put-to-volume) hoac ten trong so COCO goc cua Ultralytics. group: finetuned (5 detector chinh), zeroshot (doi chung COCO goc, classes=0), control (doi chung phu). `profile` la ten profile Modal cua ban; ket qua khong phu thuoc tai khoan.",
+  "datasets": "sportsmot_main,sportsmot_dev,indoor,drone,outdoor",
+  "jobs": [
+    {
+      "name": "yolo11l",
+      "group": "finetuned",
+      "profile": "profA",
+      "weights": "yolo11l_ft.pt",
+      "family": "yolo"
+    },
+    {
+      "name": "yolov8l",
+      "group": "finetuned",
+      "profile": "profA",
+      "weights": "yolov8l_ft.pt",
+      "family": "yolo"
+    },
+    {
+      "name": "yolo26l",
+      "group": "finetuned",
+      "profile": "profB",
+      "weights": "yolo26l_ft.pt",
+      "family": "yolo",
+      "end2end": "true"
+    },
+    {
+      "name": "rtdetrl",
+      "group": "finetuned",
+      "profile": "profB",
+      "weights": "rtdetrl_ft.pt",
+      "family": "rtdetr"
+    },
+    {
+      "name": "dfinel",
+      "group": "finetuned",
+      "profile": "profA",
+      "weights": "dfinel_ft.pth",
+      "family": "dfine",
+      "dfine_config": "dfinel_ft.yml"
+    },
+    {
+      "name": "yolo11l-zs",
+      "group": "zeroshot",
+      "profile": "profA",
+      "weights": "yolo11l.pt",
+      "family": "yolo",
+      "classes": "0"
+    },
+    {
+      "name": "yolov8l-zs",
+      "group": "zeroshot",
+      "profile": "profA",
+      "weights": "yolov8l.pt",
+      "family": "yolo",
+      "classes": "0"
+    },
+    {
+      "name": "yolo26l-zs",
+      "group": "zeroshot",
+      "profile": "profB",
+      "weights": "yolo26l.pt",
+      "family": "yolo",
+      "classes": "0",
+      "end2end": "true"
+    },
+    {
+      "name": "rtdetrl-zs",
+      "group": "zeroshot",
+      "profile": "profB",
+      "weights": "rtdetr-l.pt",
+      "family": "rtdetr",
+      "classes": "0"
+    },
+    {
+      "name": "yolo26l-nonms",
+      "group": "control",
+      "profile": "profB",
+      "weights": "yolo26l_ft.pt",
+      "family": "yolo",
+      "end2end": "false",
+      "finetuned_as": "yolo26l"
+    }
+  ]
+}

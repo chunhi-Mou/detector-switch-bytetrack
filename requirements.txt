@@ -1,0 +1,9 @@
+# Local analysis (replay, bootstrap, calibration, AP, plots, tests)
+numpy>=2.0
+scipy>=1.11
+matplotlib>=3.8
+opencv-python-headless>=4.9   # only for dataset building and inference workers
+# Cloud jobs (fine-tuning and inference run on Modal; exact pins are inside the modal_*.py image definitions)
+modal>=1.0
+# Installed inside the Modal images, not needed locally:
+# torch==2.12.1, torchvision==0.27.1, ultralytics==8.4.51, D-FINE at commit 956d1709314c2c6a4df6f34de232054578a7449f
