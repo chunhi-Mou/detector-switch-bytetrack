@@ -24,7 +24,7 @@ view. In domain the cost is close to zero for all ten detector pairs. Under came
 Outdoor cost by 35–68% but does not remove it.
 
 **Contents:** [Datasets](#datasets) · [Method](#method) · [Results](#results) · [Repository layout](#repository-layout) ·
-[Setup](#setup) · [Running](#running)
+[Setup](#setup) · [Running](#running) · [Authors](#authors)
 
 ## Datasets
 
@@ -159,6 +159,16 @@ trackid3x3-outdoor-raw/ <name>.MOV, ground_truth_MOT/<name>.txt
    `src/export_results_table.py` writes the result tables.
 
 ByteTrack is reimplemented in NumPy in `src/bytetrack_np.py` with the MOT17 settings of the official code.
+
+## Authors
+
+Group 06, Machine Learning (INT14121_CLC), PTIT.
+
+| Student ID | Name |
+|---|---|
+| B23DCCE012 | Đặng Văn Chiến |
+| B23DCCE027 | Vũ Thị Thu Duyên |
+| B23DCCE075 | Chu Tuyết Nhi |
 
 ## Acknowledgements
 
