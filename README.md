@@ -24,7 +24,7 @@ view. In domain the cost is close to zero for all ten detector pairs. Under came
 Outdoor cost by 35–68% but does not remove it.
 
 **Contents:** [Datasets](#datasets) · [Method](#method) · [Results](#results) · [Repository layout](#repository-layout) ·
-[Setup](#setup) · [Running](#running) · [Citation](#citation)
+[Setup](#setup) · [Running](#running)
 
 ## Datasets
 
@@ -159,18 +159,6 @@ trackid3x3-outdoor-raw/ <name>.MOV, ground_truth_MOT/<name>.txt
    `src/export_results_table.py` writes the result tables.
 
 ByteTrack is reimplemented in NumPy in `src/bytetrack_np.py` with the MOT17 settings of the official code.
-
-## Citation
-
-```bibtex
-@misc{group06_2026_detector_switch,
-  title  = {Fine-Tuning Detectors for Player Tracking and the Cost of Switching Detectors Midstream},
-  author = {Đặng Văn Chiến and Chu Tuyết Nhi and Vũ Thị Thu Duyên},
-  year   = {2026},
-  note   = {Machine Learning course report (INT14121\_CLC), Posts and Telecommunications Institute of Technology},
-  url    = {https://github.com/chunhi-Mou/detector-switch-bytetrack}
-}
-```
 
 ## Acknowledgements
 
